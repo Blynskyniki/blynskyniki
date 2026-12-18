@@ -4,4 +4,4 @@
 </a>
 
 
-### Contact me in Gmail: blynskyniki@gmail.com or by using Telegram: @blynskyniki
+### Contact me in Gmail: blynskyniki@gmail.com
